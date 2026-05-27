@@ -1,12 +1,19 @@
 interface StatusBadgeProps {
-  value: string;
+    value?: string | null;
 }
 
 export const StatusBadge = ({ value }: StatusBadgeProps) => {
-  const normalizedValue = value.toLowerCase();
-  const className = normalizedValue === 'active'
-    ? 'status-badge status-badge_success'
-    : 'status-badge status-badge_muted';
+    const safeValue = value?.trim();
 
-  return <span className={className}>{value || '—'}</span>;
+    if (!safeValue) {
+        return <span className="status-badge status-badge_muted">—</span>;
+    }
+
+    const normalizedValue = safeValue.toLowerCase();
+
+    const className = normalizedValue === 'active'
+        ? 'status-badge status-badge_success'
+        : 'status-badge status-badge_muted';
+
+    return <span className={className}>{safeValue}</span>;
 };

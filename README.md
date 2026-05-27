@@ -58,27 +58,6 @@ npm run preview
 
 Токен можно вставлять как обычную строку или в формате `Bearer <token>` — приложение само нормализует значение перед запросом.
 
-## Деплой
-
-### Vercel
-
-1. Загрузите код в GitHub или GitLab.
-2. Создайте новый проект на Vercel.
-3. Выберите репозиторий.
-4. Build command: `npm run build`.
-5. Output directory: `dist`.
-
-Файл `vercel.json` уже добавлен, чтобы прямые ссылки вида `/users/123` и `/posts/123` корректно открывались как SPA.
-
-### Netlify
-
-1. Загрузите код в GitHub или GitLab.
-2. Создайте новый сайт на Netlify.
-3. Build command: `npm run build`.
-4. Publish directory: `dist`.
-
-Файлы `netlify.toml` и `public/_redirects` уже добавлены для SPA-роутинга.
-
 ## Структура проекта
 
 ```text

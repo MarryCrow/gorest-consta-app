@@ -97,11 +97,8 @@ export const HomePage = () => {
     <main className="page-shell">
       <section className="hero-card">
         <div>
-          <p className="eyebrow">GoREST · React · Consta</p>
+          <p className="eyebrow">GoREST · Consta</p>
           <h1>Пользователи и посты</h1>
-          <p>
-            Небольшое SPA-приложение с токеном доступа, таблицами, пагинацией и карточками сущностей.
-          </p>
         </div>
         <TokenField value={token} error={tokenError} onChange={setToken} onValidate={validateToken} />
       </section>
